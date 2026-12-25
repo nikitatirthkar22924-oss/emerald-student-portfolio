@@ -32,7 +32,7 @@ a { color: inherit; text-decoration: none; }
 }
 .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .brand { font-size: 1.35rem; font-weight: 700; letter-spacing: -.06em; color: var(--forest); }
-.brand img {
+..brand img {
     width: 48px;
     height: 48px;
     object-fit: contain;
