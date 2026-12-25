@@ -913,3 +913,13 @@ img {
     display: flex;
     align-items: center;
 }
+.linkedin-link {
+    color: #0A66C2;
+    text-decoration: underline;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.linkedin-link:hover {
+    color: #004182;
+}
