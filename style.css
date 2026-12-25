@@ -923,3 +923,38 @@ img {
 .linkedin-link:hover {
     color: #004182;
 }
+/* Certificates Section */
+.certificate-card {
+    max-width: 420px;
+    margin: 35px auto;
+    padding: 30px;
+    background: #ffffff;
+    border: 1px solid #dce9df;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 70, 45, 0.08);
+    text-align: center;
+}
+
+.certificate-card h3 {
+    color: #08734f;
+    margin-bottom: 12px;
+}
+
+.certificate-card p {
+    margin: 10px 0;
+}
+
+.certificate-card a {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 12px 24px;
+    background: #08734f;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: 600;
+}
+
+.certificate-card a:hover {
+    background: #045638;
+}
