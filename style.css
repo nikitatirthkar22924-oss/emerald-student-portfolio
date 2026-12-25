@@ -32,7 +32,19 @@ a { color: inherit; text-decoration: none; }
 }
 .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .brand { font-size: 1.35rem; font-weight: 700; letter-spacing: -.06em; color: var(--forest); }
+.brand img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    display: block;
+}
 .brand span { color: var(--green); }
+.brand img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    display: block;
+}
 .nav-links { display: flex; gap: 25px; color: var(--muted); font-size: .9rem; }
 .nav-links a:hover, .text-link:hover, .site-footer a:hover { color: var(--green); }
 .nav-cta { color: var(--forest); border: 1px solid #A8C7B8; border-radius: 30px; padding: 9px 16px; font-size: .86rem; font-weight: 700; }
