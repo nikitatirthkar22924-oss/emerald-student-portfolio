@@ -923,38 +923,66 @@ img {
 .linkedin-link:hover {
     color: #004182;
 }
-/* Certificates Section */
+
+/* ===== Certificates Section ===== */
+
+#certificates {
+    background: var(--forest);
+    color: var(--white);
+}
+
+#certificates .eyebrow {
+    color: #A8D8C2;
+}
+
+#certificates h2 span {
+    color: #A8D8C2;
+}
+
+#certificates .lead {
+    color: #C5D9CF;
+}
+
+/* Certificate Card */
+
 .certificate-card {
     max-width: 420px;
     margin: 35px auto;
     padding: 30px;
-    background: #ffffff;
-    border: 1px solid #dce9df;
+    background: #124B3C;
+    border: 1px solid #379777;
     border-radius: 18px;
-    box-shadow: 0 10px 30px rgba(0, 70, 45, 0.08);
+    box-shadow: 0 10px 30px rgba(7, 225, 149, 0.12);
     text-align: center;
+    color: #FFFFFF;
 }
 
 .certificate-card h3 {
-    color: #08734f;
+    color: #A8D8C2;
     margin-bottom: 12px;
 }
 
 .certificate-card p {
     margin: 10px 0;
+    color: #FFFFFF;
 }
+
+/* View Certificate Button */
 
 .certificate-card a {
     display: inline-block;
     margin-top: 18px;
     padding: 12px 24px;
-    background: #08734f;
-    color: #ffffff;
+    background: #379777;
+    border: 1px solid #A8D8C2;
+    color: #FFFFFF;
     text-decoration: none;
     border-radius: 25px;
     font-weight: 600;
+    transition: 0.3s ease;
 }
 
 .certificate-card a:hover {
     background: #045638;
+    transform: translateY(-2px);
 }
