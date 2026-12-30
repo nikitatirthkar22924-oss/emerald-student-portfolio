@@ -986,7 +986,7 @@ img {
     background: #045638;
     transform: translateY(-2px);
 }
-@media (max-width: 540px) {
+@media (max-width: 770px) {
     .photo-caption {
         display: none !important;
     }
@@ -1030,3 +1030,30 @@ img {
     outline: 3px solid #D8B66A;
     outline-offset: 4px;
 }
+
+/* ===== LAPTOP PHOTO WIDTH FIX ===== */
+
+@media screen and (min-width: 801px) {
+
+    .hero-visual {
+        width: 100% !important;
+        max-width: 650px !important;
+        margin: 0 auto;
+    }
+
+    .photo-frame {
+        width: 100% !important;
+        max-width: 600px !important;
+        margin: 0 auto;
+    }
+
+    .photo-frame img {
+        display: block;
+        width: 100% !important;
+        height: 620px !important;
+        object-fit: contain !important;
+        object-position: center !important;
+    }
+
+}
+
