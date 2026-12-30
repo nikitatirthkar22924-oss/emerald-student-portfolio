@@ -986,3 +986,8 @@ img {
     background: #045638;
     transform: translateY(-2px);
 }
+@media (max-width: 540px) {
+    .photo-caption {
+        display: none !important;
+    }
+}
