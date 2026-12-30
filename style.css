@@ -1057,3 +1057,30 @@ img {
 
 }
 
+/* ===== LAPTOP PHOTO FRAME ONLY ===== */
+
+@media screen and (min-width: 801px) {
+
+    .hero-visual {
+        width: 420px !important;
+        max-width: 420px !important;
+    }
+
+    .photo-frame {
+        width: 400px !important;
+        max-width: 400px !important;
+        height: 620px !important;
+        margin: 0 auto !important;
+        overflow: hidden;
+    }
+
+    .photo-frame img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+        object-position: center top !important;
+        border-radius: 50% 50% 50px 50px;
+    }
+
+}
+
